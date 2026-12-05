@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#21150f">
+  <meta name="description" content="Explore the Mudhouse Cafe menu, drinks, bites and desserts.">
+  <title>Mudhouse Cafe | Menu</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true">M</div>
+        <div>
+          <div class="brand-name">MUDHOUSE <span>CAFE</span></div>
+          <div class="brand-tagline">GOOD FOOD. SLOW MOMENTS.</div>
+        </div>
+      </div>
+      <button class="install-btn" id="installBtn" hidden>Install app</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-kicker">WELCOME TO MUDHOUSE</div>
+        <h1>Find your<br><em>favourite.</em></h1>
+        <p>Freshly made, thoughtfully served. Take a look at our menu.</p>
+        <div class="hero-stamp">MADE WITH<br><strong>LOVE</strong></div>
+      </section>
+
+      <section class="menu-area" id="menu">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">MADE FOR YOU</div>
+            <h2>Our menu</h2>
+          </div>
+          <span class="open-note"><i></i> SAMPLE MENU</span>
+        </div>
+
+        <label class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search food or drinks..." autocomplete="off">
+        </label>
+
+        <nav class="category-tabs" id="categoryTabs" aria-label="Menu categories"></nav>
+        <div class="menu-count" id="menuCount" aria-live="polite"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>No items found. Try another search.</div>
+      </section>
+
+      <section class="about-card" id="about">
+        <div class="eyebrow">A LITTLE ABOUT US</div>
+        <h2>Your cosy corner.</h2>
+        <p>A welcoming place for good conversations, comforting bites and your favourite cup. We can't wait to serve you.</p>
+        <div class="about-rule"></div>
+        <span>THE MUDHOUSE EXPERIENCE</span>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">MUDHOUSE CAFE</div>
+      <p>Thank you for visiting.</p>
+      <small>Menu prices and availability may change. Please confirm your order with our team.</small>
+    </footer>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <a class="nav-item active" href="#menu"><span>⌂</span><small>Menu</small></a>
+      <a class="nav-item" href="#about"><span>✧</span><small>About</small></a>
+      <button class="nav-item" id="topBtn"><span>↑</span><small>Top</small></button>
+    </nav>
+  </div>
+  <script src="./menu.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
